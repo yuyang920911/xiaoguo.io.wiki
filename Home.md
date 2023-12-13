@@ -17,10 +17,7 @@
     </style>
 </head>
 <body>
-    <div id="pdf-container">
-        <object data="郭晶的简历.pdf" type="application/pdf" width="100%" height="100%">
-        </object>
-    </div>
+    123
 </body>
 </html>
 
