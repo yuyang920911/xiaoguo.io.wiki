@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Your Resume</title>
+    <title>郭晶简历</title>
     <style>
         body, html {
             height: 100%;
@@ -17,7 +17,9 @@
     </style>
 </head>
 <body>
-    123
+    <div id="pdf-container">
+        <object data="郭晶的简历.pdf" type="application/pdf" width="100%" height="100%">
+        </object>
+    </div>
 </body>
 </html>
-
